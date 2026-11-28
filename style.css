@@ -54,8 +54,20 @@ h3{ font-size:1.125rem; font-weight:700; margin-top:24px; }
 p, ul, ol, table{ margin:16px 0 0; }
 li + li{ margin-top:6px; }
 .meta{ color:var(--muted); font-size:.9375rem; margin-top:12px; }
-table{ width:100%; border-collapse:collapse; font-size:.9375rem; display:block; overflow-x:auto; }
+ul ul{ margin-top:6px; }
+code{ font-family:var(--f-mono); font-size:.85em; background:var(--surface-2); border:1px dashed var(--muted); padding:0 .3em; border-radius:2px; overflow-wrap:anywhere; }
+
+/* "Draft, not yet in force" banner: must stay prominent while the texts are drafts */
+.draft{ margin-top:24px; padding:14px 16px; border-left:4px solid var(--red); background:var(--surface-2); border-radius:2px; }
+
+/* wide tables scroll sideways inside their box instead of widening the page */
+.table{ margin-top:16px; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.table table{ margin:0; }
+.table table:has(th:nth-child(3)){ min-width:34rem; } /* 3+ columns: scroll on phones rather than squash */
+table{ width:100%; border-collapse:collapse; font-size:.9375rem; line-height:1.5; }
 th, td{ text-align:left; vertical-align:top; padding:8px 12px 8px 0; border-bottom:1px solid var(--line); }
+th{ font-family:var(--f-head); font-size:.875rem; border-bottom-width:2px; }
+h2[id], h3[id]{ scroll-margin-top:16px; }
 
 /* marker for where the final text goes (phase 2 removes it) */
 .placeholder{ margin-top:32px; padding:20px; border:2px dashed var(--muted); border-radius:4px; background:var(--surface-2); }

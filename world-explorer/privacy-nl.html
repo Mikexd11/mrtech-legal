@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<!-- Draft texts: keep them out of search engines until they're final. -->
+<meta name="robots" content="noindex">
 <title>Privacybeleid · World Explorer · MRTech</title>
-<meta name="description" content="Privacybeleid — World Explorer, MRTech.">
+<meta name="description" content="Privacybeleid World Explorer (Concept)">
 <link rel="alternate" hreflang="en" href="https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-en.html">
 <link rel="alternate" hreflang="nl" href="https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-nl.html">
 <link rel="stylesheet" href="../style.css">
@@ -23,18 +25,185 @@
 </header>
 <main id="main" class="wrap">
   <p class="kicker">World Explorer</p>
-  <h1>Privacybeleid</h1>
-  <p class="meta">Laatst bijgewerkt: [datum]</p>
+  <h1>Privacybeleid World Explorer</h1>
+  <p class="meta">Versie 1.0 · Geldt vanaf <code>[EFFECTIVE DATE]</code></p>
 
-  <!-- CONTENT:START (phase 2: replace everything between these markers with the final text) -->
-  <div class="placeholder">
-    <p>Hier komt de inhoud.</p>
-    <p>Het definitieve privacybeleid wordt nu geschreven en gecontroleerd. In fase 2 komt hier de goedgekeurde tekst.</p>
-  </div>
+  <!-- CONTENT:START (generated from the reviewed Markdown in the vault: Projects/World Explorer/Legal/) -->
+<p class="draft" role="note"><strong>Concept, nog niet van kracht.</strong> Dit beleid wordt voorbereid voor de lancering van World Explorer en geldt nog niet.</p>
+<p>Hier lees je wat de Android-app World Explorer met je gegevens doet. Met "we" en "ons" bedoelen we Mike Rijkens, handelend onder de naam MRTech.</p>
+<h2 id="in-het-kort">In het kort</h2>
+<ul><li><strong>Je gps-spoor blijft op je telefoon. Wij krijgen het nooit.</strong> Dat geldt ook voor je ontdekte kaart, je tochten, je markeringen en je gezondheidsgegevens.</li><li><strong>Op onze server staat alleen je account:</strong> je e-mailadres, de naam die je opgaf, hoe je inlogt en een willekeurige ID.</li><li><strong>Een paar andere servers zien je IP-adres.</strong> De kaart, foto's van bezienswaardigheden en landdownloads haalt de app van internet. Die servers zien je IP-adres en welk stuk kaart, welke foto of welk landbestand je laadt.</li><li><strong>Advertenties zie je alleen in de gratis versie, en alleen als je op "Advertentie bekijken" tikt.</strong> Waar de wet dat eist (bijvoorbeeld in de EU), vraagt Google je toestemming voor je eerste advertentie. Advertenties zijn nooit gepersonaliseerd en we gebruiken je gps-locatie nooit voor advertenties. Pro en Max hebben geen advertenties.</li><li><strong>Aankopen lopen via Google Play.</strong> Je betaalgegevens zien wij nooit.</li><li><strong>We verkopen je gegevens niet.</strong> We stoppen geen analyse- of crashrapportagetools in de app.</li><li><strong>Jij hebt de controle.</strong> Je kunt je kaart exporteren, losse tochten verwijderen, je kaart resetten en je account in de app verwijderen.</li><li><strong>Je moet 16 jaar of ouder zijn</strong> om World Explorer te gebruiken.</li><li>Vragen? Mail naar <code>[PRIVACY EMAIL]</code>.</li></ul>
+<h2 id="s1">1. Wie is verantwoordelijk voor je gegevens</h2>
+<p>World Explorer is gemaakt door <strong>Mike Rijkens, handelend onder de naam MRTech</strong>. MRTech is een handelsnaam en geen apart bedrijf. Mike is dus zelf verantwoordelijk voor je gegevens (de "verwerkingsverantwoordelijke" volgens de AVG).</p>
+<ul><li>Adres: <code>[ADDRESS]</code></li><li>KvK-nummer: <code>[KVK NUMBER]</code></li><li>E-mail voor privacyvragen: <code>[PRIVACY EMAIL]</code></li><li>Andere vragen: <code>[CONTACT EMAIL]</code></li><li>Naam van de ontwikkelaar op Google Play: <code>[PLAY DEVELOPER NAME]</code></li></ul>
+<p>We zijn heel klein, dus we hebben geen functionaris voor gegevensbescherming. Met privacyvragen kun je direct bij Mike terecht via <code>[PRIVACY EMAIL]</code>.</p>
+<h2 id="s2">2. Het overzicht: telefoon, server en andere diensten</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Waar</th><th scope="col">Wat</th><th scope="col">Kunnen wij het zien?</th></tr></thead>
+<tbody>
+<tr><td><strong>Alleen op je telefoon</strong></td><td>Gps-punten van je tochten, je ontdekte kaart, afstanden in Free Roam, stappen, gezondheidsgegevens uit Sportmodus, markeringen, favorieten, gevonden bezienswaardigheden, prestaties, munten, bijnaam, foto, huis en privézones, instellingen</td><td><strong>Nee.</strong> Het gaat nooit van je telefoon af, tenzij je het zelf exporteert of deelt.</td></tr>
+<tr><td><strong>Op onze server (Supabase)</strong></td><td>Je account: e-mailadres, wachtwoord (onleesbaar opgeslagen), de naam die je invulde, hoe je inlogt, inlogdata, een willekeurige ID</td><td>Ja, alleen wat nodig is voor je account.</td></tr>
+<tr><td><strong>Andere diensten</strong></td><td>Je IP-adres plus het stuk kaart, de foto of het landbestand dat je laadt; wat Google nodig heeft voor inloggen, aankopen en advertenties</td><td>Zij zien het, wij niet. Meer in hoofdstuk 6.</td></tr>
+</tbody></table></div>
+<p><strong>Wat je moet geven:</strong> voor World Explorer heb je een account nodig, en toegang tot je locatie om de mist weg te halen. De rest mag, maar hoeft niet: Free Roam, de stappenteller, Sportmodus, advertenties en een foto.</p>
+<h2 id="s3">3. Gegevens die op je telefoon blijven</h2>
+<p>We hebben World Explorer zo gebouwd dat je locatiegeschiedenis nooit bij ons komt. We kunnen deze gegevens niet zien, niet aanpassen en aan niemand geven. Toch gaan we er net zo zorgvuldig mee om als wanneer de privacywet (AVG) er volledig op van toepassing is.</p>
+<p><strong>Waarom we dit mogen:</strong> het is nodig voor functies die je zelf start, zoals een tocht of Free Roam (uitvoering van de overeenkomst, art. 6 lid 1 sub b AVG), en je geeft in Android zelf toegang tot je locatie. Voor gezondheidsgegevens vragen we je uitdrukkelijke toestemming (zie hoofdstuk 5).</p>
+<h3 id="s3-1">3.1 Je locatie tijdens een tocht (Track)</h3>
+<ul><li>Start je een tocht, dan gebruikt de app je precieze locatie om de mist weg te halen en je route vast te leggen.</li><li><strong>Ook met het scherm uit gaat het vastleggen door</strong> zolang de tocht loopt. Je ziet dan altijd een melding.</li><li>De app bewaart de gps-punten (plek, tijd en nauwkeurigheid), de vakjes van 25 m die je ontdekt hebt, het soort vervoer, de afstand en, als je dat aanzet, je stappen.</li><li>Dat blijft allemaal op je telefoon. <strong>Je gps-spoor krijgen wij nooit.</strong></li><li>Rond je de tocht af of pauzeer je hem, dan stopt het vastleggen.</li></ul>
+<h3 id="s3-2">3.2 Free Roam (locatie op de achtergrond, Pro en Max)</h3>
+<ul><li>Free Roam is de <strong>enige</strong> functie die je locatie op de achtergrond gebruikt.</li><li><strong>Zet je Free Roam aan, dan verzamelt World Explorer locatiegegevens om de mist op je kaart weg te halen, ook als de app gesloten is of niet wordt gebruikt.</strong></li><li>Free Roam staat uit tot jij het aanzet. De app vraagt Android pas om "Altijd toestaan" nadat hij je dit heeft uitgelegd.</li><li><strong>Wat er bewaard wordt:</strong> de vakjes van 25 m die je ontdekt hebt en de afstand per dag. <strong>Er wordt geen route of spoor bewaard.</strong></li><li>Je locatie blijft op je telefoon. We krijgen hem nooit, we verkopen of delen hem nooit en <strong>we gebruiken je gps-locatie nooit voor advertenties</strong>.</li><li>Zolang Free Roam loopt, zie je een melding. Stond Free Roam aan, dan start het weer na een herstart van je telefoon of een update van de app.</li><li>Met <strong>Pauzeren</strong> gaan de locatiesensoren uit tot je verdergaat.</li><li><strong>Uitzetten kan</strong> in Instellingen in de app, via de melding of in de Android-instellingen van je telefoon (zet locatietoegang op "Alleen toestaan als de app in gebruik is" of "Niet toestaan").</li></ul>
+<h3 id="s3-3">3.3 Alles wat verder op je telefoon staat</h3>
+<div class="table"><table>
+<thead><tr><th scope="col">Gegevens</th><th scope="col">Waarvoor</th></tr></thead>
+<tbody>
+<tr><td>Ontdekte kaart (vakjes van 25 m, met de datum waarop je ze voor het eerst zag)</td><td>Laat zien waar je geweest bent</td></tr>
+<tr><td>Stappen tijdens tochten (Pro, <strong>staat standaard uit</strong>)</td><td>Laat je stappen per tocht zien. Gebruikt de stappenteller van Android (toestemming "Fysieke activiteit").</td></tr>
+<tr><td>Je thuisplek, berekend op je telefoon (de plek waar je voor 06:00 het vaakst bent)</td><td>Alleen om je huis te verbergen op afbeeldingen die je deelt</td></tr>
+<tr><td>Privézones die je instelt, plus een willekeurige code per installatie</td><td>Plekken verbergen op gedeelde afbeeldingen</td></tr>
+<tr><td>Thuisland (via gps of je mobiele netwerk, door jou bevestigd) en wanneer je het voor het laatst wijzigde</td><td>Bepaalt waar vastleggen werkt, en de regel dat je één keer per jaar mag wijzigen</td></tr>
+<tr><td>Markeringen (plek, naam, notitie, icoon) en favoriete steden</td><td>Je eigen punten en lijstjes</td></tr>
+<tr><td>Gevonden bezienswaardigheden, prestaties, reeksen, en welke bezienswaardigheden al een melding gaven</td><td>Je voortgang en herinneringen</td></tr>
+<tr><td>Munten en een overzicht van je laatste 200 muntwijzigingen</td><td>Je muntsaldo (zie hoofdstuk 7)</td></tr>
+<tr><td>Bijnaam (mag, hoeft niet, maximaal 24 tekens)</td><td>Te zien in de app. <strong>Wordt niet naar ons gestuurd.</strong></td></tr>
+<tr><td>Foto voor je profiel en markering (mag, hoeft niet)</td><td>Je maakt hem met je camera-app of kiest hem uit je galerij. De app vraagt geen toestemming voor de camera. <strong>De foto blijft op je telefoon.</strong></td></tr>
+<tr><td>Dat je de voorwaarden hebt geaccepteerd en de uitleg over Sportmodus hebt gezien</td><td>Zodat de app het niet opnieuw vraagt</td></tr>
+<tr><td>Instellingen voor meldingen en het tijdstip van je herinnering</td><td>Meldingen vanaf je telefoon (zie 3.4)</td></tr>
+<tr><td>Opgeslagen foto's van bezienswaardigheden</td><td>Sneller laden. Android kan deze cache altijd leegmaken.</td></tr>
+<tr><td>Gedownloade landpakketten</td><td>Gegevens over bezienswaardigheden in een land. Geen persoonsgegevens.</td></tr>
+<tr><td>Je inlogsessie</td><td>Zodat je ingelogd blijft. Versleuteld opgeslagen.</td></tr>
+</tbody></table></div>
+<h3 id="s3-4">3.4 Meldingen</h3>
+<ul><li>Alle meldingen maakt je telefoon zelf. <strong>We gebruiken geen pushdienst.</strong></li><li>Je kunt meldingen krijgen over een bezienswaardigheid in de buurt, een weekoverzicht en je reeks. De app laat ook zien wanneer een tocht of Free Roam loopt, en wanneer een tocht gestopt is omdat Android de app sloot.</li><li>De onderwerpen zet je uit in Instellingen. Alle meldingen zet je uit in de Android-instellingen. De melding van een lopende tocht of Free Roam is verplicht van Android.</li></ul>
+<h2 id="s4">4. Gegevens op onze server: je account</h2>
+<p>Om World Explorer te gebruiken heb je een account nodig. Onze server draait bij <strong>Supabase</strong>. Supabase werkt voor ons als verwerker, met een verwerkersovereenkomst.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Gegevens</th><th scope="col">Waarom</th><th scope="col">Grondslag</th></tr></thead>
+<tbody>
+<tr><td>E-mailadres</td><td>Om in te loggen, en voor e-mails over je account</td><td>Overeenkomst (art. 6 lid 1 sub b AVG)</td></tr>
+<tr><td>Wachtwoord</td><td>Om in te loggen. Supabase bewaart het onleesbaar gemaakt (gehasht), dus niemand kan het lezen, wij ook niet.</td><td>Overeenkomst</td></tr>
+<tr><td>De naam die je invult als je je met e-mail aanmeldt</td><td>Je account</td><td>Overeenkomst</td></tr>
+<tr><td>Inloggen met Google: je Google-e-mailadres, naam en Google-gebruikers-ID. Supabase kan ook de link naar je Google-profielfoto opslaan.</td><td>Je laten inloggen met Google</td><td>Overeenkomst</td></tr>
+<tr><td>Hoe je inlogt, wanneer je account is gemaakt, wanneer je voor het laatst inlogde, of je e-mailadres bevestigd is</td><td>Je account laten werken</td><td>Overeenkomst</td></tr>
+<tr><td>Een willekeurige ID voor je account</td><td>Je aankopen in Google Play aan je account koppelen, zonder dat Google je e-mailadres krijgt</td><td>Overeenkomst</td></tr>
+<tr><td>IP-adres en technische gegevens van verzoeken (in de logs van Supabase)</td><td>Beveiliging: misbruik opsporen en de dienst draaiende houden</td><td>Gerechtvaardigd belang (art. 6 lid 1 sub f AVG): accounts veilig houden en de dienst laten werken</td></tr>
+</tbody></table></div>
+<p><strong>E-mails:</strong> we sturen alleen e-mails die je nodig hebt voor je account, zoals het bevestigen van je e-mailadres of het opnieuw instellen van je wachtwoord. Ze gaan via <code>[AUTH EMAIL SENDER]</code>. Geen nieuwsbrieven.</p>
+<p><strong>Verwijderlog:</strong> als iemand zijn account verwijdert, noteren we het tijdstip en of dat in de app of op de website gebeurde. Daarin staat <strong>niets waarmee je te herkennen bent</strong>: geen e-mailadres, geen naam, geen ID.</p>
+<p><strong>Waar het staat:</strong> Supabase-regio <code>[SUPABASE REGION]</code>. Over doorgifte buiten de EU lees je meer in hoofdstuk 11.</p>
+<h2 id="s5">5. Gezondheidsgegevens (Sportmodus, Pro en Max)</h2>
+<p>Sportmodus laat een trainingsdashboard zien. De gegevens komen uit <strong>Health Connect</strong>, de plek in Android waar gezondheidsgegevens samenkomen. Andere apps, zoals Fitbit, zetten hun gegevens in Health Connect, en World Explorer leest ze daar. We maken zelf geen verbinding met Fitbit of een andere dienst.</p>
+<h3 id="wat-sportmodus-leest-en-waarom">Wat Sportmodus leest, en waarom</h3>
+<p>Sportmodus <strong>leest alleen</strong>. Hij schrijft nooit iets in Health Connect.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Soort gegevens</th><th scope="col">Waarom we het nodig hebben</th></tr></thead>
+<tbody>
+<tr><td>Hartslag</td><td>Je hartslag tijdens en na een sportsessie laten zien</td></tr>
+<tr><td>Stappen</td><td>De stappen van een sessie laten zien</td></tr>
+<tr><td>Actief verbrande calorieën</td><td>De calorieën van een sessie laten zien</td></tr>
+<tr><td>Gewicht</td><td>Je laatste weging op het dashboard laten zien</td></tr>
+<tr><td>Vetpercentage</td><td>Je laatste meting van je weegschaal laten zien</td></tr>
+</tbody></table></div>
+<p>De waarden komen binnen zodra je bron-app synchroniseert met Health Connect. Dat is <strong>niet live</strong>: het kan een paar minuten of langer duren.</p>
+<h3 id="waar-het-blijft">Waar het blijft</h3>
+<ul><li>Van elke sportsessie blijft een overzicht op je telefoon: de activiteit, begin- en eindtijd, hartslag (gemiddeld, laagste, hoogste en een hartslagcurve), stappen, calorieën, en je laatste gewicht en vetpercentage met de datum van meten.</li><li>Die overzichten worden <strong>versleuteld</strong> opgeslagen.</li><li><strong>Je gezondheidsgegevens gaan nooit van je telefoon af.</strong> We sturen ze nooit naar onze server. Ze zitten niet in de kaartexport en niet in een back-up.</li></ul>
+<h3 id="wat-we-er-nooit-mee-doen">Wat we er nooit mee doen</h3>
+<ul><li>We gebruiken ze nooit voor advertenties.</li><li>We verkopen ze nooit en geven ze nooit aan databrokers of wie dan ook.</li><li>We gebruiken ze nooit voor beslissingen over leningen, verzekeringen of werk.</li><li>Niemand leest ze. Dat kan ook niet, want we krijgen ze nooit.</li></ul>
+<h3 id="je-toestemming">Je toestemming</h3>
+<ul><li><strong>We lezen pas gezondheidsgegevens als je daar uitdrukkelijk toestemming voor geeft</strong> (art. 9 lid 2 sub a AVG). Eerst legt ons eigen scherm uit wat Sportmodus leest. Daarna kies je in Health Connect welke soorten gegevens je toestaat.</li><li><strong>Stoppen kan</strong> door de toegang van World Explorer uit te zetten in Health Connect, dat je in de instellingen van je telefoon vindt. Daarna kan de app geen nieuwe gezondheidsgegevens meer lezen. Wat al verwerkt was, blijft daarbij gewoon geldig.</li><li><strong>Verwijder je je account,</strong> dan wist de app de sportoverzichten en haalt hij ook de toegang van World Explorer tot Health Connect weg. Je gegevens in Health Connect en Fitbit blijven zoals ze zijn.</li></ul>
+<h3 id="stappenteller-tijdens-tochten">Stappenteller tijdens tochten</h3>
+<p>Los van Sportmodus kunnen Pro en Max je stappen tijdens een tocht tellen met de stappenteller van Android. Dit <strong>staat standaard uit</strong> en je kunt het altijd weer uitzetten. Het aantal stappen wordt bij de tocht op je telefoon bewaard en zit in je kaartexport.</p>
+<h3 id="geen-medisch-hulpmiddel">Geen medisch hulpmiddel</h3>
+<p>Sportmodus is bedoeld voor fitness en algemeen welzijn. Het is geen medisch hulpmiddel en stelt geen diagnose, behandelt niets en bewaakt geen medische aandoening. Calorieën en andere waarden zijn schattingen.</p>
+<h2 id="s6">6. Andere diensten die iets van je gegevens zien</h2>
+<p>Laadt de app iets van internet, dan ziet de server die het stuurt je IP-adres. Aan je IP-adres is ongeveer te zien waar je bent (vaak je stad of regio).</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Dienst</th><th scope="col">Wat die ziet</th><th scope="col">Waarom</th><th scope="col">Grondslag</th></tr></thead>
+<tbody>
+<tr><td><strong>OpenFreeMap</strong> (kaarttegels), van Hyperknot Software Kft., Hongarije</td><td>Je IP-adres en het stuk kaart dat je bekijkt, vaak in de buurt van waar je bent</td><td>Om je de kaart te laten zien</td><td>Gerechtvaardigd belang: de kaart tonen waar je om vraagt</td></tr>
+<tr><td><strong>Wikimedia Commons</strong> (foto's van bezienswaardigheden), van de Wikimedia Foundation, VS</td><td>Je IP-adres en welke foto je opent</td><td>Om foto's van bezienswaardigheden te laten zien</td><td>Gerechtvaardigd belang: de foto tonen waar je om vraagt</td></tr>
+<tr><td><strong>Onze opslag voor landpakketten</strong> (Supabase)</td><td>Je IP-adres en welk landbestand je downloadt</td><td>Om de gegevens over bezienswaardigheden in een land te leveren</td><td>Gerechtvaardigd belang: de download leveren waar je om vraagt</td></tr>
+<tr><td><strong>Inloggen met Google</strong></td><td>Dat je inlogt met je Google-account</td><td>Om je te laten inloggen</td><td>Overeenkomst</td></tr>
+<tr><td><strong>Google Play</strong> (winkel, aankopen, stabiliteit van de app)</td><td>Je aankopen en betaling, en installatie- en crashgegevens als je Google toestemming gaf die te delen</td><td>Om Pro en Max te verkopen en te leveren, en de app werkend te houden</td><td>Overeenkomst (aankopen)</td></tr>
+<tr><td><strong>Google AdMob</strong> (alleen gratis versie, alleen als je een advertentie bekijkt)</td><td>Zie hoofdstuk 7</td><td>Advertenties</td><td>Je toestemming</td></tr>
+</tbody></table></div>
+<p>Het privacybeleid van deze diensten: <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://policies.google.com/privacy?hl=nl">Google</a>.</p>
+<p><strong>Locatie via Google Play-services.</strong> De app krijgt je positie van de locatiedienst van Android (Google Play-services). De app leest alleen de positie. Wat Google zelf met locatie doet, hangt af van je locatie-instellingen bij Google, niet van ons.</p>
+<p><strong>Offline kaarten</strong> zijn er nog niet. Komen ze er wel, dan ziet de server met de kaartbestanden je IP-adres en welk bestand je downloadt. We passen dit beleid aan voordat dat gebeurt.</p>
+<h2 id="s7">7. Advertenties (alleen in de gratis versie)</h2>
+<ul><li>Advertenties zie je alleen in de gratis versie, en <strong>alleen als je op "Advertentie bekijken" tikt</strong> om munten te verdienen. Andere advertenties zijn er niet.</li><li><strong>Pro en Max hebben geen advertenties.</strong> Met Pro of Max vraagt de app helemaal geen advertenties op.</li><li>De advertenties komen van <strong>Google AdMob</strong>. Google is voor deze gegevens zelf verantwoordelijk. <a href="https://policies.google.com/technologies/partner-sites?hl=nl">Hoe Google gegevens gebruikt van apps die zijn diensten gebruiken</a>.</li><li><strong>Eerst toestemming:</strong> waar de wet toestemming eist (bijvoorbeeld in de EU, het VK en Zwitserland), opent Google een toestemmingsscherm de eerste keer dat je op "Advertentie bekijken" tikt. Voordat je gekozen hebt, wordt er geen advertentie opgevraagd. Nee zeggen is net zo makkelijk als ja zeggen.</li><li><strong>Advertenties zijn nooit gepersonaliseerd.</strong> De app gebruikt je advertentie-ID niet: hij mag die niet eens lezen.</li><li><strong>We gebruiken je gps-locatie nooit voor advertenties.</strong> De app geeft je locatie niet aan Google. Google ziet wel je IP-adres, en daaraan is ongeveer te zien waar je bent.</li><li><strong>Wat Google krijgt:</strong> je IP-adres, informatie over je toestel en de app, een toestel-ID dat alleen werkt binnen apps van dezelfde ontwikkelaar (de "app set ID" van Android, niet de advertentie-ID), wat je met de advertentie doet, en je keuze over toestemming.</li><li>Je krijgt alleen advertenties die geschikt zijn voor iedereen (classificatie G). Advertenties voor gevoelige onderwerpen, zoals gokken, daten, financiële producten en crypto, en alcohol, worden geblokkeerd <code>[ADMOB CATEGORY BLOCKS DONE?]</code>.</li><li><strong>Je keuze wijzigen:</strong> <code>[PRIVACY &amp; ADS SETTINGS ENTRY]</code>. Dat verandert niets aan advertenties die je al zag.</li></ul>
+<h3 id="munten">Munten</h3>
+<p>Munten verdien je door een advertentie te bekijken. Ze staan alleen op je telefoon, niet in je account, en worden nooit naar ons gestuurd. De regels voor munten staan in onze Gebruiksvoorwaarden (<a href="terms-nl.html">https://mikexd11.github.io/mrtech-legal/world-explorer/terms-nl.html</a>).</p>
+<h2 id="s8">8. Aankopen</h2>
+<ul><li><strong>Aankopen lopen via Google Play en blijven bij je Google Play-account. Als je je World Explorer-account verwijdert, blijven ze daar staan.</strong></li><li>Google regelt de betaling. <strong>Je kaart- of betaalgegevens zien wij nooit.</strong></li><li>Via Google Play Console krijgen we overzichten met bestelgegevens, zoals het bestelnummer, het product, de datum, de prijs en het land. Die hebben we nodig voor onze boekhouding. Daarom downloaden we ze en bewaren we ze <strong>7 jaar</strong>, zoals de Nederlandse belastingwet eist (art. 52 AWR). Op onze eigen server houden we geen aankopen bij.</li></ul>
+<h2 id="s9">9. Afbeeldingen delen</h2>
+<ul><li>Deel je een tocht of je kaart, dan wordt de afbeelding <strong>op je telefoon</strong> gemaakt. Via het deelmenu van Android kies je zelf waar hij heen gaat. Wij krijgen niets.</li><li>Er zitten <strong>geen locatiegegevens in de afbeelding</strong> (geen EXIF- of gps-gegevens). Er zijn geen online links naar je kaart.</li><li><strong>Route tonen</strong> staat standaard uit. Je kunt het pas aanzetten als de app weet waar je woont of als je een privézone hebt ingesteld. Rond je huis en je privézones wordt de route afgeknipt, met een willekeurige marge, zodat de precieze plek niet te achterhalen is.</li><li><strong>Statistieken tonen</strong> staat standaard uit. Er staan nooit datums of tijdstippen in.</li><li>Je naam staat niet op de afbeelding.</li><li><strong>Deel hem alleen met mensen die je vertrouwt.</strong></li></ul>
+<h2 id="s10">10. Exporteren, importeren, back-ups en een nieuwe telefoon</h2>
+<ul><li><strong>We gebruiken geen back-up van Android of Google en geen overzetten van telefoon naar telefoon.</strong> Je kaart, tochten, Sport-gegevens, munten en instellingen gaan niet mee naar een nieuwe telefoon.</li><li>Een kopie bewaren doe je met <strong>Instellingen › Kaart exporteren</strong>. Op een andere telefoon gebruik je <strong>Kaart importeren</strong>. Importeren voegt het bestand toe aan de kaart die al op die telefoon staat.</li><li><strong>Het exportbestand is niet versleuteld en bevat je locatiegeschiedenis.</strong> Bewaar het dus op een veilige plek. Er staat dit in:<ul><li>je ontdekte vakjes, met de datum waarop je ze voor het eerst zag</li><li>je tochten met <strong>elk gps-punt (plek, tijd, nauwkeurigheid)</strong>, het soort vervoer en je stappen</li><li>oudere tochten uit eerdere versies van de app</li><li>de afstand per dag in Free Roam</li><li>je <strong>markeringen (met plek, naam en notitie)</strong> en favoriete steden</li><li>de bezienswaardigheden die je ontdekt hebt</li></ul></li><li>Wat er <strong>niet</strong> in staat: munten, Sport- en gezondheidsgegevens, je foto, je privézones en je instellingen.</li><li>De export is een JSON-bestand.</li></ul>
+<h2 id="s11">11. Wie gegevens krijgt, en doorgifte buiten de EU</h2>
+<ul><li><strong>Ontvangers:</strong> Supabase (onze verwerker, en de subverwerkers die het gebruikt), Google (inloggen, Google Play, AdMob), OpenFreeMap en de Wikimedia Foundation.</li><li><strong>We verkopen je gegevens niet</strong> en delen ze niet met databrokers.</li><li><strong>Doorgifte buiten de EU:</strong><ul><li><strong>Supabase</strong> is een Amerikaans bedrijf. Ons project draait in regio <code>[SUPABASE REGION]</code>. Supabase en zijn subverwerkers kunnen toch vanuit het buitenland bij gegevens, bijvoorbeeld voor support. Daarvoor gelden de verwerkersovereenkomst van Supabase en de standaardcontractbepalingen van de EU.</li><li><strong>Google</strong> valt onder het EU-VS Data Privacy Framework en gebruikt standaardcontractbepalingen.</li><li><strong>De Wikimedia Foundation</strong> zit in de VS en krijgt je IP-adres als je een foto laadt.</li><li><strong>OpenFreeMap</strong> wordt vanuit Hongarije (EU) gerund. In zijn privacybeleid staat niet waar de servers staan. Volgens OpenFreeMap kan het Cloudflare, een Amerikaans bedrijf, gebruiken om kaarttegels te leveren.</li></ul></li><li>Wil je een kopie van deze afspraken? Vraag het via <code>[PRIVACY EMAIL]</code>.</li></ul>
+<h2 id="s12">12. Hoe lang we gegevens bewaren</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Gegevens</th><th scope="col">Hoe lang</th></tr></thead>
+<tbody>
+<tr><td>Alles op je telefoon</td><td>Tot je een tocht verwijdert, Kaart resetten of Account verwijderen gebruikt, of de app verwijdert</td></tr>
+<tr><td>Opgeslagen foto's van bezienswaardigheden</td><td>Tot Android de cache leegmaakt</td></tr>
+<tr><td>Je account op onze server</td><td>Tot je je account verwijdert</td></tr>
+<tr><td>Logs en back-ups bij Supabase</td><td><code>[SUPABASE LOG &amp; BACKUP RETENTION]</code>, daarna worden ze vanzelf gewist</td></tr>
+<tr><td>Anoniem verwijderlog</td><td>2 jaar</td></tr>
+<tr><td>Bestelgegevens uit Google Play Console</td><td>7 jaar (belastingwet)</td></tr>
+</tbody></table></div>
+<h2 id="s13">13. Je gegevens en je account verwijderen</h2>
+<h3 id="in-de-app">In de app</h3>
+<ul><li><strong>Eén tocht verwijderen:</strong> wist de route, statistieken en gps-punten van die tocht, en het sportoverzicht dat erbij hoort. De vakjes die je ontdekte, blijven open.</li><li><strong>Kaart resetten:</strong> wist je ontdekte kaart en je tochten van je telefoon.</li><li><strong>Account verwijderen:</strong> Instellingen › Account › Account verwijderen. Voor je veiligheid log je eerst opnieuw in (met je wachtwoord of met Google).</li></ul>
+<h3 id="wat-account-verwijderen-wist">Wat "Account verwijderen" wist</h3>
+<ul><li><strong>Op onze server:</strong> je account en je willekeurige ID, meteen.</li><li><strong>Op je telefoon:</strong><ul><li>je ontdekte kaart, je tochten, je afstanden in Free Roam en je ontdekkingen</li><li>je Sport- en gezondheidsoverzichten, en de toegang van World Explorer tot Health Connect (lukt dat niet, dan laat de app een knop zien om Health Connect te openen)</li><li>markeringen en favorieten, prestaties, munten en het muntoverzicht</li><li>je foto, bijnaam, privézones, thuisland en de geaccepteerde voorwaarden</li><li>gedeelde afbeeldingen die nog in de cache stonden</li></ul></li><li>Een lopende tocht of Free Roam stopt.</li></ul>
+<h3 id="wat-blijft-en-waarom">Wat blijft, en waarom</h3>
+<ul><li><strong>Aankopen</strong> blijven bij je Google Play-account. Als je je account verwijdert, worden ze niet geannuleerd of terugbetaald.</li><li><strong>Bestelgegevens</strong> uit Google Play bewaren we 7 jaar, omdat de belastingwet dat eist.</li><li><strong>Het anonieme verwijderlog</strong> (tijdstip en app of website, niets waarmee je te herkennen bent).</li><li><strong>Logs en back-ups bij Supabase</strong>, tot ze vanzelf gewist worden (zie hoofdstuk 12).</li><li><strong>Een paar instellingen op je telefoon:</strong> taal, thema, gedownloade landpakketten, opgeslagen foto's van bezienswaardigheden, je keuze over advertentietoestemming, en een paar weergave- en meldingsinstellingen. Verwijder de app om ook die te wissen.</li></ul>
+<h3 id="zonder-de-app">Zonder de app</h3>
+<p>Ga naar <a href="delete-account.html">https://mikexd11.github.io/mrtech-legal/world-explorer/delete-account.html</a>. Daar lees je hoe je je account verwijdert. Kun je de app niet gebruiken? Mail dan naar <code>[PRIVACY EMAIL]</code> vanaf het e-mailadres van je account. We verwijderen je account dan binnen een maand (meestal veel sneller).</p>
+<h2 id="s14">14. Een gedeelde telefoon</h2>
+<p>Je kaart hoort bij de telefoon, niet bij je account. Log je uit, dan blijft de kaart op de telefoon staan. Logt iemand anders op dezelfde telefoon in, dan ziet die dezelfde kaart en dezelfde munten. Gebruik Kaart resetten of Account verwijderen voordat je je telefoon aan iemand anders geeft.</p>
+<h2 id="s15">15. Namen van bedrijven in de gegevens over bezienswaardigheden</h2>
+<p>De gegevens over bezienswaardigheden komen uit open bronnen, zoals OpenStreetMap en Wikidata. Sommige plekken zijn naar een persoon genoemd, bijvoorbeeld een winkel van een eenmanszaak. Zo'n naam kan een persoonsgegeven zijn. We tonen deze namen omdat ze nuttig zijn voor wie op ontdekking gaat (gerechtvaardigd belang). Wil je dat je naam verdwijnt, of klopt er iets niet? Mail naar <code>[CONTACT EMAIL]</code> en we passen het aan.</p>
+<h2 id="s16">16. Automatische beslissingen</h2>
+<p>We nemen geen automatische beslissingen over je die juridische gevolgen hebben of je op een vergelijkbare manier flink raken. Twee kleine dingen rekent de app zelf uit, allebei op je telefoon:</p>
+<ul><li><strong>Je thuisplek,</strong> alleen om die te verbergen op afbeeldingen die je deelt.</li><li><strong>Je thuisland,</strong> dat bepaalt waar vastleggen werkt. Je bevestigt het zelf en je kunt het één keer per jaar wijzigen.</li></ul>
+<h2 id="s17">17. Je rechten</h2>
+<p>Je hebt het recht om:</p>
+<ul><li><strong>Inzage</strong> te vragen: welke gegevens we over je hebben. Wat op je telefoon staat, zie je altijd zelf in de app.</li><li><strong>Correctie</strong> te vragen: verkeerde gegevens laten aanpassen.</li><li><strong>Verwijdering</strong> te vragen: verwijder je account in de app, of vraag het ons (zie hoofdstuk 13).</li><li><strong>Beperking</strong> te vragen: dat we je gegevens minder gebruiken zolang er iets wordt uitgezocht.</li><li><strong>Bezwaar</strong> te maken tegen gebruik op basis van gerechtvaardigd belang (logs, kaarttegels, foto's, bedrijfsnamen).</li><li>Je gegevens <strong>mee te nemen</strong> in een bestand. Voor je kaart gebruik je Instellingen › Kaart exporteren. Voor je accountgegevens mail je ons.</li><li><strong>Toestemming in te trekken:</strong> voor gezondheidsgegevens in Health Connect, voor advertenties via <code>[PRIVACY &amp; ADS SETTINGS ENTRY]</code>. Wat al gebeurd is, blijft daarbij geldig.</li></ul>
+<p><strong>Hoe je het vraagt:</strong> mail naar <code>[PRIVACY EMAIL]</code> vanaf het e-mailadres van je account. Zo weten we dat jij het echt bent. Hebben we meer nodig om zeker te zijn, dan vragen we zo weinig mogelijk.</p>
+<p><strong>Hoe snel:</strong> je krijgt <strong>binnen een maand</strong> antwoord. Is een verzoek ingewikkeld, dan kunnen we nog twee maanden extra nodig hebben. Dat laten we je dan binnen die eerste maand weten.</p>
+<p>Gegevens die alleen op je telefoon staan, kunnen wij niet zien, opsturen of voor je wissen. Die beheer je zelf in de app.</p>
+<h2 id="s18">18. Beveiliging</h2>
+<ul><li>Alle verbindingen zijn versleuteld (TLS).</li><li>Op onze server kan elk account alleen zijn eigen gegevens lezen (Row Level Security van Supabase). De beheersleutel komt nooit in de app.</li><li>Op je telefoon worden je inlogsessie en je Sport-gegevens versleuteld opgeslagen. De app doet niet mee aan back-ups en overzetten naar een andere telefoon.</li><li>Om je account te verwijderen, moet je eerst opnieuw inloggen.</li><li>Gaat er iets mis waardoor je gegevens in gevaar komen (een datalek), dan melden we dat binnen 72 uur bij de Autoriteit Persoonsgegevens. Is het risico groot, dan laten we het jou ook weten.</li></ul>
+<h2 id="s19">19. Leeftijd</h2>
+<p>Je moet 16 jaar of ouder zijn om World Explorer te gebruiken. De app is niet voor kinderen gemaakt. We vragen niet naar je geboortedatum. Denk je dat iemand onder de 16 een account heeft? Mail naar <code>[PRIVACY EMAIL]</code> en we verwijderen het.</p>
+<h2 id="s20">20. Toestemmingen in Android</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Toestemming</th><th scope="col">Waarom</th></tr></thead>
+<tbody>
+<tr><td>Internet en netwerkstatus</td><td>Inloggen, kaarttegels, foto's, downloads</td></tr>
+<tr><td>Precieze en globale locatie</td><td>De mist weghalen en tochten vastleggen</td></tr>
+<tr><td>Locatie op de achtergrond ("Altijd toestaan")</td><td>Alleen voor Free Roam, pas gevraagd na uitleg</td></tr>
+<tr><td>Voorgronddienst (locatie, synchroniseren)</td><td>Houdt een tocht of Free Roam aan met het scherm uit; maakt downloads af</td></tr>
+<tr><td>Starten bij opstarten</td><td>Start Free Roam opnieuw na een herstart of update, als het aanstond</td></tr>
+<tr><td>Fysieke activiteit</td><td>De stappenteller tijdens tochten, als je die aanzet</td></tr>
+<tr><td>Meldingen</td><td>Herinneringen en de melding van een lopende tocht</td></tr>
+<tr><td>Health Connect: hartslag, stappen, actieve calorieën, gewicht en vetpercentage lezen</td><td>Sportmodus, met je toestemming</td></tr>
+</tbody></table></div>
+<p>De app gebruikt geen advertentie-ID en vraagt geen toestemming voor de camera.</p>
+<h2 id="s21">21. Wijzigingen in dit beleid</h2>
+<p>Passen we dit beleid aan, dan veranderen we het versienummer en de datum bovenaan. Bij belangrijke wijzigingen laten we het je vooraf weten in de app of per e-mail.</p>
+<h2 id="s22">22. Talen</h2>
+<p>Dit beleid is er in het Nederlands (<a href="privacy-nl.html">https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-nl.html</a>) en het Engels (<a href="privacy-en.html">https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-en.html</a>). Verschillen ze van elkaar, dan geldt de Nederlandse versie, tenzij de Engelse versie gunstiger voor je is.</p>
+<h2 id="s23">23. Contact en klachten</h2>
+<ul><li>Privacyvragen en verzoeken: <code>[PRIVACY EMAIL]</code>. Je krijgt binnen een maand antwoord.</li><li>Per post: Mike Rijkens, handelend onder de naam MRTech, <code>[ADDRESS]</code>.</li><li>Niet tevreden over hoe we met je gegevens omgaan? Laat het ons eerst weten, dan lossen we het op. Je mag ook een klacht indienen bij de <a href="https://autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>, of bij de privacytoezichthouder in het EU-land waar je woont.</li></ul>
+<p>Gebruiksvoorwaarden: <a href="terms-nl.html">https://mikexd11.github.io/mrtech-legal/world-explorer/terms-nl.html</a></p>
   <!-- CONTENT:END -->
 </main>
 <footer class="foot">
-  <div class="wrap">© MRTech · <a href="terms-nl.html">Gebruiksvoorwaarden</a> · <a href="privacy-en.html" lang="en">English</a></div>
+  <div class="wrap">Laatst bijgewerkt 2026-11-28 · © MRTech · <a href="terms-nl.html">Gebruiksvoorwaarden</a> · <a href="privacy-en.html" lang="en">English</a></div>
 </footer>
 </body>
 </html>

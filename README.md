@@ -20,8 +20,9 @@ The World Explorer app links to these exact file names
 ## Updating a document
 
 1. Edit the final Markdown in the vault (`Projects/World Explorer/Legal/`), reviewed by Kevin.
-2. Replace everything between `<!-- CONTENT:START -->` and `<!-- CONTENT:END -->` in the
-   matching page with the HTML of that text, and set the "Last updated" date.
+2. Run `tools/md2legal.py` (below); it rewrites the four pages between `<!-- CONTENT:START -->` and `<!-- CONTENT:END -->`
 3. Commit, push to `main`; Pages publishes in about a minute.
 
-Status: scaffold only (phase 1). Not pushed; the GitHub repo doesn't exist yet.
+Status: draft texts (reviewed by Kevin 2026-11-28), marked `noindex` and "not yet in force".
+Pages are generated from the Markdown with `tools/md2legal.py` (run it with Blender's Python:
+`python.exe -I tools/md2legal.py "<vault>/Projects/World Explorer/Legal" .`). Edit the Markdown, not the HTML.

@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<!-- Draft texts: keep them out of search engines until they're final. -->
+<meta name="robots" content="noindex">
 <title>Privacy policy · World Explorer · MRTech</title>
-<meta name="description" content="Privacy policy — World Explorer, MRTech.">
+<meta name="description" content="World Explorer Privacy Policy (Draft)">
 <link rel="alternate" hreflang="en" href="https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-en.html">
 <link rel="alternate" hreflang="nl" href="https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-nl.html">
 <link rel="stylesheet" href="../style.css">
@@ -23,18 +25,185 @@
 </header>
 <main id="main" class="wrap">
   <p class="kicker">World Explorer</p>
-  <h1>Privacy policy</h1>
-  <p class="meta">Last updated: [date]</p>
+  <h1>World Explorer Privacy Policy</h1>
+  <p class="meta">Version 1.0 · Effective from <code>[EFFECTIVE DATE]</code></p>
 
-  <!-- CONTENT:START (phase 2: replace everything between these markers with the final text) -->
-  <div class="placeholder">
-    <p>Content goes here.</p>
-    <p>The final privacy policy is being written and reviewed. Phase 2 fills this page in from the approved Markdown.</p>
-  </div>
+  <!-- CONTENT:START (generated from the reviewed Markdown in the vault: Projects/World Explorer/Legal/) -->
+<p class="draft" role="note"><strong>Draft, not yet in force.</strong> This policy is being prepared for the launch of World Explorer and doesn't apply yet.</p>
+<p>This policy explains what the World Explorer app for Android does with your data. "We" and "us" means Mike Rijkens, trading as MRTech.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Your GPS trail stays on your phone. We never receive it.</strong> The same goes for your explored map, your journeys, your markers and your health data.</li><li><strong>Our server only holds your account:</strong> your email address, the name you gave, how you sign in, and a random ID.</li><li><strong>Some other servers see your IP address.</strong> To show the map, landmark photos and country downloads, the app loads them from the internet. Those servers see your IP address and which map area, photo or country file you load.</li><li><strong>Ads appear only in the free version, and only when you tap "Watch ad".</strong> Where the law requires it (for example in the EU), Google asks for your consent before your first ad. Ads are never personalised, and we never use your GPS location for ads. Pro and Max have no ads.</li><li><strong>Purchases go through Google Play.</strong> We never see your payment details.</li><li><strong>We don't sell your data.</strong> We don't put analytics or crash-reporting tools in the app.</li><li><strong>You're in control.</strong> You can export your map, delete single journeys, reset your map, or delete your account in the app.</li><li><strong>You must be 16 or older</strong> to use World Explorer.</li><li>Questions? Email <code>[PRIVACY EMAIL]</code>.</li></ul>
+<h2 id="s1">1. Who is responsible for your data</h2>
+<p>World Explorer is made by <strong>Mike Rijkens, trading as MRTech</strong>. MRTech is a trade name, not a separate company, so Mike is personally responsible for your data (the "controller" under the GDPR).</p>
+<ul><li>Address: <code>[ADDRESS]</code></li><li>KvK (Dutch Chamber of Commerce) number: <code>[KVK NUMBER]</code></li><li>Email for privacy questions: <code>[PRIVACY EMAIL]</code></li><li>Other questions: <code>[CONTACT EMAIL]</code></li><li>Developer name on Google Play: <code>[PLAY DEVELOPER NAME]</code></li></ul>
+<p>We're a very small team, so we don't have a data protection officer. Privacy questions go straight to Mike at <code>[PRIVACY EMAIL]</code>.</p>
+<h2 id="s2">2. The big picture: phone, server, and other services</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Where</th><th scope="col">What</th><th scope="col">Can we see it?</th></tr></thead>
+<tbody>
+<tr><td><strong>On your phone only</strong></td><td>GPS points of your journeys, your explored map, Free Roam distances, steps, health data from Sport mode, markers, favourites, landmarks you found, achievements, coins, nickname, photo, home and private zones, settings</td><td><strong>No.</strong> It never leaves your phone unless you export or share it yourself.</td></tr>
+<tr><td><strong>On our server (Supabase)</strong></td><td>Your account: email, password (stored scrambled), the name you entered, sign-in method, sign-in dates, a random ID</td><td>Yes, only what's needed to run your account.</td></tr>
+<tr><td><strong>Other services</strong></td><td>Your IP address plus the map area, photo or country file you load; the data Google needs for sign-in, purchases and ads</td><td>They see it, not us. Details in section 6.</td></tr>
+</tbody></table></div>
+<p><strong>What you have to give:</strong> you need an account to use World Explorer, and location access to clear the fog. Everything else is optional: Free Roam, the step counter, Sport mode, ads and a photo.</p>
+<h2 id="s3">3. Data that stays on your phone</h2>
+<p>We built World Explorer so that your location history never reaches us. We can't see this data, change it, or give it to anyone. We still treat it with the same care as if the privacy law (GDPR) fully applied.</p>
+<p><strong>Why we're allowed to use it:</strong> it's needed for the features you start yourself, like a journey or Free Roam (contract, GDPR art. 6(1)(b)), and you allow location access in Android. For health data, we ask your explicit consent (see section 5).</p>
+<h3 id="s3-1">3.1 Location during a journey (Track)</h3>
+<ul><li>When you start a journey, the app uses your precise location to clear the fog and record your route.</li><li><strong>It keeps recording with the screen off</strong> while the journey runs. You'll always see a notification while that happens.</li><li>It stores the GPS points (position, time and accuracy), the 25 m squares you uncovered, the travel type, the distance and, if you turn it on, your steps.</li><li>It all stays on your phone. <strong>We never receive your GPS trail.</strong></li><li>When you finish or pause the journey, recording stops.</li></ul>
+<h3 id="s3-2">3.2 Free Roam (background location, Pro and Max)</h3>
+<ul><li>Free Roam is the <strong>only</strong> feature that uses your location in the background.</li><li><strong>When you turn it on, World Explorer collects location data to clear the fog on your map even when the app is closed or not in use.</strong></li><li>It's off until you turn it on. The app asks Android for "Allow all the time" only after it has explained this to you.</li><li><strong>What it stores:</strong> the 25 m squares you uncovered and the distance per day. <strong>It doesn't store a route or trail.</strong></li><li>Your location stays on your phone. We never receive it, we never sell or share it, and <strong>we never use your GPS location for ads</strong>.</li><li>While Free Roam runs, you see a notification. If Free Roam was on, it starts again after your phone restarts or the app updates.</li><li><strong>Pause</strong> stops the location sensors until you continue.</li><li><strong>To turn it off:</strong> use Settings in the app, the notification, or your phone's Android settings (change location access to "Only while using the app" or "Don't allow").</li></ul>
+<h3 id="s3-3">3.3 Everything else on your phone</h3>
+<div class="table"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">What it's for</th></tr></thead>
+<tbody>
+<tr><td>Explored map (25 m squares, with the date you first saw them)</td><td>Shows where you've been</td></tr>
+<tr><td>Step count during journeys (Pro, <strong>off by default</strong>)</td><td>Shows steps per journey. Uses Android's step counter ("Physical activity" permission).</td></tr>
+<tr><td>Home location, worked out on your phone (the spot where you most often are before 06:00)</td><td>Only used to hide your home on images you share</td></tr>
+<tr><td>Private zones you set, plus a random code per install</td><td>Hide places on shared images</td></tr>
+<tr><td>Home country (from GPS or your mobile network, confirmed by you) and when you last changed it</td><td>Decides where tracking works, and the once-a-year change rule</td></tr>
+<tr><td>Markers (position, name, note, icon) and favourite cities</td><td>Your own pins and lists</td></tr>
+<tr><td>Landmarks you found, achievements, streaks, a list of landmarks you were already notified about</td><td>Progress and reminders</td></tr>
+<tr><td>Coins and a history of your last 200 coin changes</td><td>Your coin balance (see section 7)</td></tr>
+<tr><td>Nickname (optional, up to 24 characters)</td><td>Shown in the app. <strong>Not sent to us.</strong></td></tr>
+<tr><td>Photo for your profile and marker (optional)</td><td>You take it with your camera app or pick it from your gallery. The app doesn't ask for camera permission. <strong>The photo stays on your phone.</strong></td></tr>
+<tr><td>A note that you accepted the terms, and that you saw the Sport mode explanation</td><td>So the app doesn't ask again</td></tr>
+<tr><td>Notification settings and reminder time</td><td>Local reminders (see section 3.4)</td></tr>
+<tr><td>Cached landmark photos</td><td>Faster loading. Android can clear this cache at any time.</td></tr>
+<tr><td>Downloaded country packs</td><td>Landmark data for a country. Not personal data.</td></tr>
+<tr><td>Your sign-in session</td><td>Keeps you signed in. Stored encrypted.</td></tr>
+</tbody></table></div>
+<h3 id="s3-4">3.4 Notifications</h3>
+<ul><li>All notifications are created on your phone. <strong>We don't use a push service.</strong></li><li>Topics you can get: a landmark nearby, a weekly summary and a streak reminder. The app also tells you when a journey or Free Roam is running, and when a journey stopped because Android closed the app.</li><li>You can turn the topics off in Settings, or turn off all notifications in Android settings. The notification for a running journey or Free Roam is required by Android.</li></ul>
+<h2 id="s4">4. Data on our server: your account</h2>
+<p>You need an account to use World Explorer. Our server runs on <strong>Supabase</strong>, which works for us as a processor under a data processing agreement.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Legal basis</th></tr></thead>
+<tbody>
+<tr><td>Email address</td><td>Your login, and emails about your account</td><td>Contract (art. 6(1)(b))</td></tr>
+<tr><td>Password</td><td>Your login. Supabase stores it scrambled (hashed), so nobody can read it, us included.</td><td>Contract</td></tr>
+<tr><td>The name you enter when you sign up with email</td><td>Your account</td><td>Contract</td></tr>
+<tr><td>Sign-in with Google: your Google email, name and Google user ID. Supabase may also store the link to your Google profile picture.</td><td>Signing you in with Google</td><td>Contract</td></tr>
+<tr><td>Sign-in method, when your account was created, your last sign-in, whether your email is confirmed</td><td>Running your account</td><td>Contract</td></tr>
+<tr><td>A random ID made for your account</td><td>Linking your Google Play purchases to your account, without giving Google your email</td><td>Contract</td></tr>
+<tr><td>IP address and technical details of requests (in Supabase's logs)</td><td>Security: spotting abuse, keeping the service running</td><td>Legitimate interest (art. 6(1)(f)): keeping accounts safe and the service working</td></tr>
+</tbody></table></div>
+<p><strong>Emails:</strong> we only send emails you need for your account, like confirming your email address or resetting your password. They're sent through <code>[AUTH EMAIL SENDER]</code>. No newsletters.</p>
+<p><strong>Deletion log:</strong> when an account is deleted, we note the time and whether it was done in the app or on the web. This note contains <strong>nothing that identifies you</strong>: no email, no name, no ID.</p>
+<p><strong>Where it's stored:</strong> Supabase region <code>[SUPABASE REGION]</code>. See section 11 on transfers outside the EU.</p>
+<h2 id="s5">5. Health data (Sport mode, Pro and Max)</h2>
+<p>Sport mode shows a workout dashboard. It reads data from <strong>Health Connect</strong>, Android's own health data hub. Other apps, like Fitbit, put their data into Health Connect, and World Explorer reads it from there. We don't connect to Fitbit or any other service directly.</p>
+<h3 id="what-sport-mode-reads-and-why">What Sport mode reads, and why</h3>
+<p>Sport mode <strong>only reads</strong>. It never writes to Health Connect.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Data type</th><th scope="col">Why we need it</th></tr></thead>
+<tbody>
+<tr><td>Heart rate</td><td>Shows your heart rate during and after a Sport session</td></tr>
+<tr><td>Steps</td><td>Shows the steps of a session</td></tr>
+<tr><td>Active calories burned</td><td>Shows the calories of a session</td></tr>
+<tr><td>Weight</td><td>Shows your latest weigh-in on the dashboard</td></tr>
+<tr><td>Body fat</td><td>Shows your latest body fat reading from a scale</td></tr>
+</tbody></table></div>
+<p>The values arrive when your source app syncs with Health Connect. That's <strong>not live</strong>: it can take a few minutes or more.</p>
+<h3 id="where-it-s-kept">Where it's kept</h3>
+<ul><li>A summary of each Sport session stays on your phone: the activity, start and end time, heart rate (average, low, high and a heart-rate curve), steps, calories, and your latest weight and body fat with the date they were measured.</li><li>These summaries are stored <strong>encrypted</strong>.</li><li><strong>Your health data never leaves your phone.</strong> We never send it to our server. It's not in the map export, and it's not in any backup.</li></ul>
+<h3 id="what-we-never-do-with-it">What we never do with it</h3>
+<ul><li>We never use it for ads.</li><li>We never sell it, and we never give it to data brokers or anyone else.</li><li>We never use it for decisions about credit, insurance or jobs.</li><li>Nobody reads it. We can't, because we never receive it.</li></ul>
+<h3 id="your-consent">Your consent</h3>
+<ul><li><strong>We only read health data after you give your explicit consent</strong> (GDPR art. 9(2)(a)). First our own screen explains what Sport mode reads, then Health Connect asks you to choose which data types to allow.</li><li><strong>To stop:</strong> turn off World Explorer's access in Health Connect, which you find in your phone's settings. Then the app can't read any new health data. Stopping doesn't affect what was processed before.</li><li><strong>When you delete your account,</strong> the app deletes the Sport summaries and also removes World Explorer's access to Health Connect. Your data in Health Connect and Fitbit isn't touched.</li></ul>
+<h3 id="step-counter-during-journeys">Step counter during journeys</h3>
+<p>Separately from Sport mode, Pro and Max can count your steps during a journey with Android's step counter. It's <strong>off by default</strong> and you can turn it off at any time. The step count is saved with the journey on your phone, and it's included when you export your map.</p>
+<h3 id="not-a-medical-device">Not a medical device</h3>
+<p>Sport mode is for fitness and general wellbeing. It is not a medical device and doesn't diagnose, treat or monitor any medical condition. Calories and other values are estimates.</p>
+<h2 id="s6">6. Other services that see some of your data</h2>
+<p>When the app loads something from the internet, the server that sends it sees your IP address. Your IP address shows roughly where you are (often your city or region).</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Service</th><th scope="col">What it sees</th><th scope="col">Why</th><th scope="col">Legal basis</th></tr></thead>
+<tbody>
+<tr><td><strong>OpenFreeMap</strong> (map tiles), run by Hyperknot Software Kft., Hungary</td><td>Your IP address and the map area you're looking at, which is often near where you are</td><td>To show you the map</td><td>Legitimate interest: showing the map you asked for</td></tr>
+<tr><td><strong>Wikimedia Commons</strong> (landmark photos), run by the Wikimedia Foundation, USA</td><td>Your IP address and which photo you open</td><td>To show landmark photos</td><td>Legitimate interest: showing the photo you asked for</td></tr>
+<tr><td><strong>Our country-pack storage</strong> (Supabase)</td><td>Your IP address and which country file you download</td><td>To deliver landmark data for a country</td><td>Legitimate interest: delivering the download you asked for</td></tr>
+<tr><td><strong>Google Sign-In</strong></td><td>That you sign in with your Google account</td><td>To sign you in</td><td>Contract</td></tr>
+<tr><td><strong>Google Play</strong> (store, purchases, app stability)</td><td>Your purchases and payment, and install and crash data if you allowed Google to share it</td><td>To sell and deliver Pro and Max, and to keep the app working</td><td>Contract (purchases)</td></tr>
+<tr><td><strong>Google AdMob</strong> (free version only, only when you watch an ad)</td><td>See section 7</td><td>Ads</td><td>Your consent</td></tr>
+</tbody></table></div>
+<p>The privacy policies of these services: <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation</a>, <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://policies.google.com/privacy">Google</a>.</p>
+<p><strong>Location from Google Play services.</strong> The app gets your position from Android's location service (Google Play services). The app only reads the position. What Google itself does with location depends on your Google location settings, not on us.</p>
+<p><strong>Offline maps</strong> aren't available yet. If we add them, the server that hosts the map files will see your IP address and which file you download. We'll update this policy before that happens.</p>
+<h2 id="s7">7. Ads (free version only)</h2>
+<ul><li>Ads only appear in the free version, and <strong>only when you tap "Watch ad"</strong> to earn coins. There are no other ads.</li><li><strong>Pro and Max have no ads.</strong> With Pro or Max, the app doesn't request ads at all.</li><li>Ads come from <strong>Google AdMob</strong>. Google acts as an independent controller for this data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps that use its services</a>.</li><li><strong>Consent first:</strong> where the law requires consent (for example in the EU, the UK and Switzerland), Google's consent form opens the first time you tap "Watch ad". No ad is requested before you've made a choice. Saying no is as easy as saying yes.</li><li><strong>Ads are never personalised.</strong> The app doesn't use your advertising ID: it doesn't have permission to read it.</li><li><strong>We never use your GPS location for ads.</strong> The app doesn't pass your location to Google. Google does see your IP address, which shows roughly where you are.</li><li><strong>What Google receives:</strong> your IP address, information about your device and the app, a device ID that only works within apps from the same developer (Android's "app set ID", not the advertising ID), how you interact with the ad, and your consent choice.</li><li>Ad content is limited to family-safe ads (rating G). Ads for sensitive categories such as gambling, dating, financial products and crypto, and alcohol are blocked <code>[ADMOB CATEGORY BLOCKS DONE?]</code>.</li><li><strong>To change your choice:</strong> <code>[PRIVACY &amp; ADS SETTINGS ENTRY]</code>. Changing it doesn't affect ads you saw before.</li></ul>
+<h3 id="coins">Coins</h3>
+<p>You earn coins by watching an ad. Coins are stored only on your phone, not in your account. They're never sent to us. The rules for coins are in our Terms of Use (<a href="terms-en.html">https://mikexd11.github.io/mrtech-legal/world-explorer/terms-en.html</a>).</p>
+<h2 id="s8">8. Purchases</h2>
+<ul><li><strong>Purchases are handled by Google Play and stay on your Google Play account. Deleting your World Explorer account doesn't remove them.</strong></li><li>Google handles your payment. <strong>We never see your card or payment details.</strong></li><li>Google Play Console gives us reports with order details, such as the order number, product, date, price and country. We need these for our bookkeeping, so we download them and keep them for <strong>7 years</strong>, as Dutch tax law requires (art. 52 AWR). We don't keep a separate purchase database on our server.</li></ul>
+<h2 id="s9">9. Sharing images</h2>
+<ul><li>When you share a journey or your map, the image is made <strong>on your phone</strong>. You choose where it goes with Android's share menu. We receive nothing.</li><li>The image has <strong>no location data attached</strong> (no EXIF or GPS data). There are no online links to your map.</li><li><strong>Show route</strong> is off by default. You can only turn it on once the app knows your home or you've set a private zone. Around your home and your private zones, the route is cut off, with a random margin so the exact spot can't be worked out.</li><li><strong>Show stats</strong> is off by default. Stats never include dates or times of day.</li><li>The image doesn't show your name.</li><li><strong>Only share with people you trust.</strong></li></ul>
+<h2 id="s10">10. Export, import, backup and a new phone</h2>
+<ul><li><strong>We don't use Android or Google backup, or phone-to-phone transfer.</strong> Your map, journeys, Sport data, coins and settings don't move to a new phone.</li><li>To keep a copy, use <strong>Settings › Export map</strong>. To bring it to another phone, use <strong>Import map</strong>. Import adds the file to the map already on that phone.</li><li><strong>The export file is not encrypted and contains your location history</strong>, so keep it somewhere safe. It contains:<ul><li>your explored squares, with the date you first saw them</li><li>your journeys with <strong>every GPS point (position, time, accuracy)</strong>, the travel type and steps</li><li>older journeys from earlier app versions</li><li>Free Roam distance per day</li><li>your <strong>markers (with position, name and note)</strong> and favourite cities</li><li>the landmarks you discovered</li></ul></li><li>The export does <strong>not</strong> contain coins, Sport or health data, your photo, your private zones or your settings.</li><li>The export is a JSON file.</li></ul>
+<h2 id="s11">11. Who receives data, and transfers outside the EU</h2>
+<ul><li><strong>Recipients:</strong> Supabase (our processor, and the subprocessors it uses), Google (sign-in, Google Play, AdMob), OpenFreeMap and the Wikimedia Foundation.</li><li><strong>We don't sell your data</strong>, and we don't share it with data brokers.</li><li><strong>Transfers outside the EU:</strong><ul><li><strong>Supabase</strong> is a US company. Our project runs in region <code>[SUPABASE REGION]</code>. Supabase and its subprocessors may still access data from outside the EU, for example for support. That's covered by Supabase's data processing agreement with the EU Standard Contractual Clauses.</li><li><strong>Google</strong> uses the EU-US Data Privacy Framework and Standard Contractual Clauses.</li><li><strong>The Wikimedia Foundation</strong> is in the USA. It receives your IP address when you load a photo.</li><li><strong>OpenFreeMap</strong> is run from Hungary (EU). Its privacy policy doesn't say where its servers are. OpenFreeMap says it may use Cloudflare, a US company, to deliver map tiles.</li></ul></li><li>You can ask us for a copy of these safeguards at <code>[PRIVACY EMAIL]</code>.</li></ul>
+<h2 id="s12">12. How long we keep data</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">How long</th></tr></thead>
+<tbody>
+<tr><td>Everything on your phone</td><td>Until you delete a journey, use Reset map or Delete account, or uninstall the app</td></tr>
+<tr><td>Cached landmark photos</td><td>Until Android clears the cache</td></tr>
+<tr><td>Your account on our server</td><td>Until you delete your account</td></tr>
+<tr><td>Supabase logs and backups</td><td><code>[SUPABASE LOG &amp; BACKUP RETENTION]</code>, after that they're deleted automatically</td></tr>
+<tr><td>Anonymous deletion log</td><td>2 years</td></tr>
+<tr><td>Order reports from Google Play Console</td><td>7 years (tax law)</td></tr>
+</tbody></table></div>
+<h2 id="s13">13. Deleting your data and your account</h2>
+<h3 id="in-the-app">In the app</h3>
+<ul><li><strong>Delete one journey:</strong> removes its route, stats and GPS points, and its Sport summary. The squares you uncovered stay uncovered.</li><li><strong>Reset map:</strong> clears your explored map and journeys from your phone.</li><li><strong>Delete account:</strong> Settings › Account › Delete account. For your safety, you sign in again first (password or Google).</li></ul>
+<h3 id="what-delete-account-deletes">What "Delete account" deletes</h3>
+<ul><li><strong>On our server:</strong> your account and your random ID, right away.</li><li><strong>On your phone:</strong><ul><li>your explored map, journeys, Free Roam distances and discoveries</li><li>Sport and health summaries, and World Explorer's access to Health Connect (if removing access fails, the app shows a button to open Health Connect)</li><li>markers and favourites, achievements, coins and the coin history</li><li>your photo, nickname, private zones, home country and the terms you accepted</li><li>shared images that were still cached</li></ul></li><li>A running journey or Free Roam stops.</li></ul>
+<h3 id="what-stays-and-why">What stays, and why</h3>
+<ul><li><strong>Purchases</strong> stay on your Google Play account. Deleting your account doesn't cancel or refund them.</li><li><strong>Order reports</strong> from Google Play are kept for 7 years, because tax law requires it.</li><li><strong>The anonymous deletion log</strong> (time and app or web, nothing that identifies you).</li><li><strong>Logs and backups at Supabase</strong> until they're deleted automatically (see section 12).</li><li><strong>Some settings on your phone:</strong> language, theme, downloaded country packs, cached landmark photos, your ad consent choice, and some display and notification settings. Uninstall the app to remove these too.</li></ul>
+<h3 id="without-the-app">Without the app</h3>
+<p>Go to <a href="delete-account.html">https://mikexd11.github.io/mrtech-legal/world-explorer/delete-account.html</a>. It explains how to delete your account. If you can't use the app, email <code>[PRIVACY EMAIL]</code> from the email address on your account, and we delete your account within one month (usually much sooner).</p>
+<h2 id="s14">14. A shared phone</h2>
+<p>Your map belongs to the phone, not to your account. If you sign out, the map stays on the phone. If someone else signs in on the same phone, they see the same map and the same coins. Use Reset map or Delete account before you give your phone to someone else.</p>
+<h2 id="s15">15. Business names in landmark data</h2>
+<p>Landmark data comes from open sources like OpenStreetMap and Wikidata. Some places are named after a person, for example a shop run by a sole trader, so a name can be personal data. We show these names because it's useful for people exploring (legitimate interest). If you want your name removed, or something is wrong, email <code>[CONTACT EMAIL]</code> and we'll fix it.</p>
+<h2 id="s16">16. Automated decisions</h2>
+<p>We don't make automated decisions about you that have legal or similarly big effects. Two small things are worked out automatically, both on your phone:</p>
+<ul><li><strong>Your home spot,</strong> only to hide it on images you share.</li><li><strong>Your home country,</strong> which decides where tracking works. You confirm it yourself, and you can change it once a year.</li></ul>
+<h2 id="s17">17. Your rights</h2>
+<p>You have the right to:</p>
+<ul><li><strong>Access:</strong> ask what data we have about you. Data on your phone you can see in the app at any time.</li><li><strong>Correction:</strong> ask us to fix wrong data.</li><li><strong>Deletion:</strong> delete your account in the app, or ask us (see section 13).</li><li><strong>Restriction:</strong> ask us to use your data less while something is being sorted out.</li><li><strong>Objection:</strong> object to uses based on legitimate interest (logs, map tiles, photos, business names).</li><li><strong>Portability:</strong> get your data in a file. Use Settings › Export map for your map. For your account data, email us.</li><li><strong>Withdrawing consent:</strong> for health data, in Health Connect. For ads, through <code>[PRIVACY &amp; ADS SETTINGS ENTRY]</code>. This doesn't affect what happened before.</li></ul>
+<p><strong>How to ask:</strong> email <code>[PRIVACY EMAIL]</code> from the email address on your account. That's how we check it's really you. If we need more to be sure, we'll ask for as little as possible.</p>
+<p><strong>How fast:</strong> we answer <strong>within one month</strong>. If a request is complicated, we may need up to two more months. We'll tell you within the first month if that's the case.</p>
+<p>Data that only exists on your phone, we can't see, send or delete for you. You manage it yourself in the app.</p>
+<h2 id="s18">18. Security</h2>
+<ul><li>All connections use encryption (TLS).</li><li>On our server, every account can only read its own data (Supabase Row Level Security). The admin key never goes into the app.</li><li>On your phone, your sign-in session and your Sport data are stored encrypted. The app is excluded from backups and phone-to-phone transfer.</li><li>To delete your account, you have to sign in again first.</li><li>If a data breach happens that puts your data at risk, we report it to the Dutch Data Protection Authority within 72 hours, and we tell you if the risk is high.</li></ul>
+<h2 id="s19">19. Age</h2>
+<p>You must be 16 or older to use World Explorer. The app isn't made for children. We don't ask for your date of birth. If you think someone under 16 has an account, email <code>[PRIVACY EMAIL]</code> and we'll delete it.</p>
+<h2 id="s20">20. Android permissions</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td>Internet and network state</td><td>Sign-in, map tiles, photos, downloads</td></tr>
+<tr><td>Precise and approximate location</td><td>Clearing the fog and recording journeys</td></tr>
+<tr><td>Background location ("Allow all the time")</td><td>Free Roam only, asked only after an explanation</td></tr>
+<tr><td>Foreground service (location, data sync)</td><td>Keeps a journey or Free Roam running with the screen off; finishes downloads</td></tr>
+<tr><td>Start at boot</td><td>Restarts Free Roam after a restart or update, if it was on</td></tr>
+<tr><td>Physical activity</td><td>The optional step counter during journeys</td></tr>
+<tr><td>Notifications</td><td>Local reminders and the running-journey notification</td></tr>
+<tr><td>Health Connect: read heart rate, steps, active calories, weight, body fat</td><td>Sport mode, with your consent</td></tr>
+</tbody></table></div>
+<p>The app doesn't use the advertising ID or camera permission.</p>
+<h2 id="s21">21. Changes to this policy</h2>
+<p>If we change this policy, we update the version number and the date at the top. For important changes, we tell you in the app or by email before they take effect.</p>
+<h2 id="s22">22. Languages</h2>
+<p>This policy is available in English (<a href="privacy-en.html">https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-en.html</a>) and Dutch (<a href="privacy-nl.html">https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-nl.html</a>). If they differ, the Dutch version applies, unless the English version is more favourable to you.</p>
+<h2 id="s23">23. Contact and complaints</h2>
+<ul><li>Privacy questions and requests: <code>[PRIVACY EMAIL]</code>. We answer within one month.</li><li>Post: Mike Rijkens, trading as MRTech, <code>[ADDRESS]</code>.</li><li>Not happy with how we handle your data? Tell us first, so we can fix it. You also have the right to complain to the Dutch Data Protection Authority, the <a href="https://autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>, or to the data protection authority in the EU country where you live.</li></ul>
+<p>Terms of Use: <a href="terms-en.html">https://mikexd11.github.io/mrtech-legal/world-explorer/terms-en.html</a></p>
   <!-- CONTENT:END -->
 </main>
 <footer class="foot">
-  <div class="wrap">© MRTech · <a href="terms-en.html">Terms of use</a> · <a href="privacy-nl.html" lang="nl">Nederlands</a></div>
+  <div class="wrap">Last updated 2026-11-28 · © MRTech · <a href="terms-en.html">Terms of use</a> · <a href="privacy-nl.html" lang="nl">Nederlands</a></div>
 </footer>
 </body>
 </html>
