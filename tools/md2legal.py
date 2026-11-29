@@ -161,7 +161,7 @@ def page(lang, short, title, version, body, other_lang, other_lang_label, other_
 <meta name="color-scheme" content="light dark">
 <!-- Draft texts: keep them out of search engines until they're final. -->
 <meta name="robots" content="noindex">
-<title>{html.escape(short)} · World Explorer · MRTech</title>
+<title>{html.escape(short)} · Pocket Hiker · MRTech</title>
 <meta name="description" content="{html.escape(title)} ({ui['draft_note']})">
 <link rel="alternate" hreflang="en" href="{BASE}{en_file}">
 <link rel="alternate" hreflang="nl" href="{BASE}{nl_file}">
@@ -179,7 +179,7 @@ def page(lang, short, title, version, body, other_lang, other_lang_label, other_
   </div>
 </header>
 <main id="main" class="wrap">
-  <p class="kicker">World Explorer</p>
+  <p class="kicker">Pocket Hiker</p>
   <h1>{inline(title)}</h1>
   <p class="meta">{version}</p>
 
