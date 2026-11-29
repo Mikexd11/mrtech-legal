@@ -1,4 +1,4 @@
-"""Convert the reviewed World Explorer legal Markdown into the MRTech Legal page shells.
+"""Convert the reviewed World Explorer legal Markdown into the MRTechGG Legal page shells.
 
 Small purpose-built converter (no Markdown library on this PC): handles exactly what the texts use:
 frontmatter, the Obsidian nav line, #/##/### headings, paragraphs, '-' lists (2-space nesting),
@@ -23,8 +23,8 @@ PAGES = [
     ("Gebruiksvoorwaarden.md", "terms-nl.html", "nl", "Gebruiksvoorwaarden", "terms-en.html", "English", "privacy-nl.html", "Privacybeleid"),
 ]
 UI = {
-    "en": {"skip": "Skip to content", "legal": "Legal", "updated": "Last updated 2026-11-28", "draft_note": "Draft"},
-    "nl": {"skip": "Naar de inhoud", "legal": "Juridisch", "updated": "Laatst bijgewerkt 2026-11-28", "draft_note": "Concept"},
+    "en": {"skip": "Skip to content", "legal": "Legal", "updated": "Last updated 2026-11-29", "draft_note": "Draft"},
+    "nl": {"skip": "Naar de inhoud", "legal": "Juridisch", "updated": "Laatst bijgewerkt 2026-11-29", "draft_note": "Concept"},
 }
 DRAFT_MARKERS = ("**Draft, not yet in force.**", "**Concept, nog niet van kracht.**")
 
@@ -161,7 +161,7 @@ def page(lang, short, title, version, body, other_lang, other_lang_label, other_
 <meta name="color-scheme" content="light dark">
 <!-- Draft texts: keep them out of search engines until they're final. -->
 <meta name="robots" content="noindex">
-<title>{html.escape(short)} · Pocket Hiker · MRTech</title>
+<title>{html.escape(short)} · Pocket Hiker · MRTechGG</title>
 <meta name="description" content="{html.escape(title)} ({ui['draft_note']})">
 <link rel="alternate" hreflang="en" href="{BASE}{en_file}">
 <link rel="alternate" hreflang="nl" href="{BASE}{nl_file}">
@@ -171,7 +171,7 @@ def page(lang, short, title, version, body, other_lang, other_lang_label, other_
 <a class="skip" href="#main">{ui['skip']}</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../index.html">MRTech<span>.</span> {ui['legal']}</a>
+    <a class="brand" href="../index.html">MRTechGG<span>.</span> {ui['legal']}</a>
     <ul class="switch">
       <li><a href="{other_lang}" hreflang="{other}" lang="{other}">{other_lang_label}</a></li>
       <li><a href="{other_doc}">{other_doc_label}</a></li>
@@ -188,7 +188,7 @@ def page(lang, short, title, version, body, other_lang, other_lang_label, other_
   <!-- CONTENT:END -->
 </main>
 <footer class="foot">
-  <div class="wrap">{ui['updated']} · © MRTech · <a href="{other_doc}">{other_doc_label}</a> · <a href="{other_lang}" lang="{other}">{other_lang_label}</a></div>
+  <div class="wrap">{ui['updated']} · © MRTechGG · <a href="{other_doc}">{other_doc_label}</a> · <a href="{other_lang}" lang="{other}">{other_lang_label}</a></div>
 </footer>
 </body>
 </html>
