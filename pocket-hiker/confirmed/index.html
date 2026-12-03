@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBE3A0">
+<title>Pocket Hiker</title>
+<!--
+  Pocket Hiker: the page the sign-up confirmation link lands on (Isa, Round 14).
+  Supabase verifies the email, then redirects here (Redirect URL). This page hands the ?code=… to the app
+  (worldexplorer://auth-callback, the scheme the app already handles) or, on a computer, says what to do next.
+  States: confirmed on Android · confirmed on a computer / iPhone · link expired or already used.
+  Preview without a real link: ?preview=android|desktop|expired&lang=en|nl
+  Self-contained: fonts/ and img/ sit next to this file. No trackers, no cookies, no external requests.
+-->
+<style>
+@font-face{font-family:Geist;src:url(fonts/geist_regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist_semibold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Caveat;src:url(fonts/caveat_bold.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--page:#FBE3A0;--ink:#111;--soft:#2B2B2B;--mut:#5E5A52;--card:#fff;--yellow:#FFD84D;--orange:#FF7A2F;--danger:#E0473A;--link:#B33F12}
+html,body{background:var(--page);color:var(--ink);font-family:Geist,'Segoe UI',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:max(20px,env(safe-area-inset-top)) 20px max(28px,env(safe-area-inset-bottom))}
+.wrap{width:100%;max-width:460px;display:flex;flex-direction:column;flex:1}
+header{display:flex;align-items:center;gap:10px;height:48px}
+header img{width:40px;height:40px;display:block}
+header b{font:600 19px/1 Geist,'Segoe UI',sans-serif;letter-spacing:-.01em}
+.stage{position:relative;margin-top:120px}
+.arnold{position:absolute;right:6px;bottom:calc(100% - 26px);width:132px;height:auto;z-index:2;pointer-events:none}
+.card{position:relative;background:var(--card);border:2.5px solid var(--ink);border-radius:26px;box-shadow:5px 5px 0 var(--ink);padding:24px 22px 18px}
+.disc{width:44px;height:44px;border-radius:50%;border:2.5px solid var(--ink);background:var(--yellow);display:grid;place-items:center}
+.disc.err{background:var(--danger);color:#fff;font:600 22px/1 Geist,sans-serif}
+h1{font:600 34px/36px Geist,'Segoe UI',sans-serif;letter-spacing:-.04em;margin-top:16px}
+p.body{font:400 16px/24px Geist,'Segoe UI',sans-serif;color:var(--soft);margin-top:10px}
+.pill{display:flex;align-items:center;justify-content:center;gap:10px;height:60px;border-radius:99px;background:var(--ink);color:#fff;font:600 17px Geist,'Segoe UI',sans-serif;text-decoration:none;margin-top:22px;-webkit-tap-highlight-color:transparent}
+.pill:active{transform:scale(.97)}
+.pill:focus-visible,.link:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.small{font:400 13px/19px Geist,'Segoe UI',sans-serif;color:var(--mut);margin-top:14px}
+.link{display:flex;align-items:center;justify-content:center;min-height:44px;font:600 15px Geist,'Segoe UI',sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;margin-top:6px}
+.trail{list-style:none;margin-top:18px}
+.trail li{display:flex;gap:12px;position:relative;padding-bottom:14px;font:400 16px/23px Geist,'Segoe UI',sans-serif;color:var(--soft)}
+.trail li:last-child{padding-bottom:0}
+.trail li b{font-weight:600;color:var(--ink)}
+.trail .rail{width:22px;flex:none;position:relative}
+.trail .rail i{position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--orange);border:2px solid var(--ink);font:600 12px/18px Geist,sans-serif;font-style:normal;color:#111;text-align:center}
+.trail li:not(:last-child) .rail:after{content:"";position:absolute;left:10px;top:25px;bottom:-2px;border-left:2px dashed rgba(17,17,17,.32)}
+footer{margin-top:auto;padding-top:34px;text-align:center}
+footer .note{font:700 24px/1 Caveat,'Segoe Print',cursive;transform:rotate(-3deg);display:inline-block}
+footer .f{font:400 12.5px/18px Geist,'Segoe UI',sans-serif;color:var(--mut);margin-top:10px}
+footer .f a{color:var(--mut)}
+@media (min-width:700px){ .stage{margin-top:150px} h1{font-size:40px;line-height:42px} .card{padding:30px 30px 22px} .arnold{width:150px} }
+@media (prefers-reduced-motion:no-preference){ .card{animation:in .38s cubic-bezier(.2,.8,.2,1) both} .arnold{animation:pop .42s .12s cubic-bezier(.3,1.4,.5,1) both} }
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6) translateY(20px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="img/pocket-hiker-stamp-192.png" alt=""><b>POCKET HIKER</b></header>
+  <main class="stage" id="stage"></main>
+  <footer><span class="note" id="note"></span><p class="f" id="foot"></p></footer>
+</div>
+<script>
+(function(){
+  var PKG='com.mrtech.worldexplorer', SCHEME='worldexplorer', HOST='auth-callback';
+  var PLAY='https://play.google.com/store/apps/details?id='+PKG;
+  var q=new URLSearchParams(location.search), h=new URLSearchParams(location.hash.replace(/^#/,''));
+  var langs=(navigator.languages||[navigator.language||'en']).join(',').toLowerCase();
+  var nl=(q.get('lang')||'').indexOf('nl')===0 || (!q.get('lang') && /(^|,)nl/.test(langs));
+  var android=/android/i.test(navigator.userAgent);
+  var err=q.get('error')||h.get('error')||q.get('error_code')||h.get('error_code');
+  var state=err?'expired':(android?'android':'desktop');
+  var pv=q.get('preview'); if(pv){state=pv;android=(pv!=='desktop');}
+
+  // Hand the whole query (?code=…) to the app. intent:// keeps it to our package and falls back to Play.
+  var pass=new URLSearchParams(location.search); ['preview','lang'].forEach(function(k){pass.delete(k)});
+  var qs=pass.toString()?('?'+pass.toString()):'';
+  var intent='intent://'+HOST+qs+'#Intent;scheme='+SCHEME+';package='+PKG+';S.browser_fallback_url='+encodeURIComponent(PLAY)+';end';
+  var deep=SCHEME+'://'+HOST+qs;
+  var open=/chrome|samsungbrowser/i.test(navigator.userAgent)?intent:deep;
+
+  var T=nl?{
+    okH:'E-mailadres bevestigd', okP:'Top. Open Pocket Hiker om het inloggen af te ronden.', open:'Open Pocket Hiker',
+    okSmall:'Gebeurt er niets? Open de app zelf en log in met je e-mailadres en wachtwoord.', noApp:'Nog geen app? Download hem in Google Play',
+    dkP:'Pak je telefoon erbij. Nog twee stapjes:', s1:'<b>Open Pocket Hiker</b> op je Android-telefoon.', s2:'<b>Log in</b> met het e-mailadres en wachtwoord van net.',
+    dkSmall:'Je kunt dit venster sluiten.', exH:'Deze link is verlopen', exP:'Links werken 24 uur en maar één keer. Open Pocket Hiker en meld je opnieuw aan met hetzelfde e-mailadres: dan sturen we een nieuwe link.',
+    exSmall:'Al bevestigd? Dan kun je gewoon inloggen in de app.', note:'tot zo op de kaart!', foot:'Pocket Hiker · gemaakt door MRTechGG', priv:'Privacy',
+    privUrl:'https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-nl.html'
+  }:{
+    okH:'Email confirmed', okP:'Nice one. Open Pocket Hiker to finish signing in.', open:'Open Pocket Hiker',
+    okSmall:'Nothing happens? Open the app yourself and sign in with your email and password.', noApp:"Don't have the app yet? Get it on Google Play",
+    dkP:'Grab your phone. Two small steps left:', s1:'<b>Open Pocket Hiker</b> on your Android phone.', s2:'<b>Sign in</b> with the email and password you just used.',
+    dkSmall:'You can close this window.', exH:'This link has expired', exP:"Links work for 24 hours and only once. Open Pocket Hiker and sign up again with the same email: we'll send you a new link.",
+    exSmall:'Already confirmed? Then just sign in in the app.', note:'see you on the map!', foot:'Pocket Hiker · made by MRTechGG', priv:'Privacy',
+    privUrl:'https://mikexd11.github.io/mrtech-legal/world-explorer/privacy-en.html'
+  };
+  document.documentElement.lang=nl?'nl':'en';
+  var check='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var arrow='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var html='';
+  if(state==='expired'){
+    html='<img class="arnold" src="img/arnold-map.png" alt=""><section class="card" aria-live="polite"><div class="disc err" aria-hidden="true">!</div><h1>'+T.exH+'</h1><p class="body">'+T.exP+'</p>'
+      +(android?'<a class="pill" href="'+open+'">'+T.open+arrow+'</a>':'')+'<p class="small">'+T.exSmall+'</p></section>';
+  } else if(state==='desktop'){
+    html='<img class="arnold" src="img/arnold-phone.png" alt=""><section class="card" aria-live="polite"><div class="disc" aria-hidden="true">'+check+'</div><h1>'+T.okH+'</h1><p class="body">'+T.dkP+'</p>'
+      +'<ol class="trail"><li><span class="rail"><i>1</i></span><span>'+T.s1+'</span></li><li><span class="rail"><i>2</i></span><span>'+T.s2+'</span></li></ol>'
+      +'<p class="small">'+T.dkSmall+'</p></section>';
+  } else {
+    html='<img class="arnold" src="img/arnold-celebrate.png" alt=""><section class="card" aria-live="polite"><div class="disc" aria-hidden="true">'+check+'</div><h1>'+T.okH+'</h1><p class="body">'+T.okP+'</p>'
+      +'<a class="pill" id="open" href="'+open+'">'+T.open+arrow+'</a><p class="small">'+T.okSmall+'</p>'
+      +'<a class="link" href="'+PLAY+'">'+T.noApp+'</a></section>';
+  }
+  document.getElementById('stage').innerHTML=html;
+  document.getElementById('note').textContent=T.note;
+  document.getElementById('foot').innerHTML=T.foot+' · <a href="'+T.privUrl+'">'+T.priv+'</a>';
+  document.title=(state==='expired'?T.exH:T.okH)+' · Pocket Hiker';
+  // Android with a code: try the app once by itself; the button stays for when the browser blocks it.
+  if(state==='android' && !pv && q.get('code')){ setTimeout(function(){ location.href=open; }, 350); }
+})();
+</script>
+</body>
+</html>
